@@ -1,0 +1,10 @@
+Blueshift Alert[2023-02-07 09:38:49.605086] INFO :Set up alert manager Blueshift Alert Manager[49196] with retry limits 20.
+Blueshift Alert[None] INFO :Starting backtest with NIFTY50SmallCapLiquid251mHarami.py
+Blueshift Alert[None] INFO :engine: 2.1.0, broker:nse-backtest, timezone:Asia/Calcutta, total sessions:62
+Blueshift Alert[2019-01-01 00:00:00+05:30] INFO in algorithm:risk management: enabled exit cool-off period for 30 minutes.
+Blueshift Alert[2019-01-16 15:29:00+05:30] INFO :A cash dividend of 100.24423499999489 was applied to TCS.
+Blueshift Alert[2019-01-23 15:29:00+05:30] INFO :A cash dividend of 100.20327624999999 was applied to INFY.
+Blueshift Alert[None] INFO :backtest run complete, time taken 0:50:36.540000.
+Blueshift Alert[None] INFO :Simulated 62 sessions out of 62.
+Blueshift Alert[None] INFO :first open: 2019-01-01 00:00:00+05:30
+Blueshift Alert[None] INFO :last simulated: 2019-03-29 00:00:00+05:30

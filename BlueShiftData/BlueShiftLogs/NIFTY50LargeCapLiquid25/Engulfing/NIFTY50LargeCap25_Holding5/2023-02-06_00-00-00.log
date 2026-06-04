@@ -1,0 +1,8 @@
+Blueshift Alert[2023-02-06 19:21:53.441656] INFO :Set up alert manager Blueshift Alert Manager[48865] with retry limits 20.
+Blueshift Alert[None] INFO :Starting backtest with demo3.py
+Blueshift Alert[None] INFO :engine: 2.1.0, broker:nse-backtest, timezone:Asia/Calcutta, total sessions:62
+Blueshift Alert[2019-01-01 00:00:00+05:30] INFO in algorithm:risk management: enabled exit cool-off period for 30 minutes.
+Blueshift Alert[None] INFO :backtest run complete, time taken 0:51:12.550000.
+Blueshift Alert[None] INFO :Simulated 62 sessions out of 62.
+Blueshift Alert[None] INFO :first open: 2019-01-01 00:00:00+05:30
+Blueshift Alert[None] INFO :last simulated: 2019-03-29 00:00:00+05:30

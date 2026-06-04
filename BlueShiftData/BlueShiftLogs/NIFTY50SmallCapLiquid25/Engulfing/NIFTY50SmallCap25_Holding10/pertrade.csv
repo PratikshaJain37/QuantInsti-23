@@ -1,0 +1,28 @@
+,All trades,Long trades
+Total number of round_trips,773,773
+Percent profitable,0.4735,0.4735
+Winning round_trips,366,366
+Losing round_trips,390,390
+Even round_trips,17,17
+Total profit,-1817.25,-1817.25
+Gross profit,13803.0,13803.0
+Gross loss,-15620.25,-15620.25
+Profit factor,0.8837,0.8837
+Avg. trade net profit,-2.3509,-2.3509
+Avg. winning trade,37.7131,37.7131
+Avg. losing trade,-40.0519,-40.0519
+Ratio Avg. Win:Avg. Loss,0.9416,0.9416
+Largest winning trade,626.25,626.25
+Largest losing trade,-539.5,-539.5
+Avg duration,01:03:31,01:03:31
+Median duration,00:10:00,00:10:00
+Longest duration,2 days 18:24:00,2 days 18:24:00
+Shortest duration,00:10:00,00:10:00
+Avg returns all round_trips,-0.0,-0.0
+Avg returns winning,0.0,0.0
+Avg returns losing,-0.0,-0.0
+Median returns all round_trips,0,0
+Median returns winning,0.0,0.0
+Median returns losing,-0.0,-0.0
+Largest winning trade,0.0004,0.0004
+Largest losing trade,-0.0005,-0.0005
